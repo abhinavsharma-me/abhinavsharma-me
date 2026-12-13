@@ -16,17 +16,18 @@ Python is my primary language, followed by TypeScript and JavaScript.
 
 ### Technologies & Tools
 
-**AI & Agent Systems**
+**AI Agents**
 
 LangGraph and RAG are at the centre of my AI engineering work.
 
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/Pydantic_AI-E92063?logo=pydantic&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-6C5CE7" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Transformers-FFD21E?logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/Langfuse-000000" /> <img src="https://img.shields.io/badge/OpenTelemetry-000000?logo=opentelemetry&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/Langfuse-000000" /> <img src="https://img.shields.io/badge/Pydantic_AI-E92063?logo=pydantic&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-6C5CE7" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Transformers-FFD21E?logo=huggingface&logoColor=black" /> 
 
 **Workflows & Data**
 
 PostgreSQL is my primary choice for application data and vector storage.
 
-<img src="https://img.shields.io/badge/Temporal-000000?logo=temporal&logoColor=white" /> <img src="https://img.shields.io/badge/Celery-37814A?logo=celery&logoColor=white" /> <img src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white" /> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-4169E1?logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Temporal-000000?logo=temporal&logoColor=white" /> <img src="https://img.shields.io/badge/Celery-37814A?logo=celery&logoColor=white" />  <img src="https://img.shields.io/badge/OpenTelemetry-000000?logo=opentelemetry&logoColor=white" />
+ <img src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white" /> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-4169E1?logo=postgresql&logoColor=white" />
 
 **Application Engineering**
 
